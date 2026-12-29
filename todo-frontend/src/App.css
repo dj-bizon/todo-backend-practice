@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #edf2f7; color: #243247; font-family: Arial, sans-serif; }
+#root { width: 100%; }
+.app { width: min(760px, calc(100% - 32px)); margin: 60px auto; padding: 32px; border-radius: 20px; background: white; box-shadow: 0 12px 35px #20304718; }
+h1 { margin: 0 0 24px; font-size: 32px; }
+.task-form, .edit-form, .task-actions { display: flex; gap: 10px; align-items: center; }
+.task-form input, .edit-form input { flex: 1; min-width: 0; padding: 12px; border: 1px solid #cbd5e1; border-radius: 8px; font: inherit; }
+button { border: 0; border-radius: 8px; padding: 12px 16px; background: #2563eb; color: #fff; cursor: pointer; font: inherit; }
+button:hover { filter: brightness(.92); }
+button:disabled { opacity: .6; cursor: not-allowed; }
+.task-list { margin: 24px 0 0; padding: 0; list-style: none; }
+.task-item { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px; margin-bottom: 10px; border: 1px solid #e2e8f0; border-radius: 10px; background: #f8fafc; }
+.task-item span { overflow-wrap: anywhere; min-width: 0; }
+.edit-form { width: 100%; flex-wrap: wrap; }
+.edit-button { background: #0f766e; }
+.delete-button { background: #dc2626; }
+.cancel-button { background: #64748b; }
+.error-message { background: #fee2e2; color: #991b1b; padding: 12px; border-radius: 8px; }
+@media (max-width: 600px) {
+  .app { padding: 20px; margin: 24px auto; }
+  .task-item { align-items: flex-start; flex-direction: column; }
+  .task-actions { flex-wrap: wrap; }
+}
